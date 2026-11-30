@@ -587,22 +587,7 @@
     "city": "Bhubaneswar",
     "name": "GDG Bhubaneswar",
     "url": "https://gdg.community.dev/gdg-bhubaneswar/",
-    "events": [
-      {
-        "title": "GDG DevFest 2026 Bhubaneswar",
-        "start_date": "2026-11-28T11:30:00Z",
-        "end_date": "2026-11-29T11:30:00Z",
-        "url": "https://gdg.community.dev/e/mnkqzg/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "AI - Gemini",
-          "DevFest",
-          "Hackathon",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",
@@ -649,19 +634,7 @@
     "city": "Vadodara",
     "name": "GDG Baroda",
     "url": "https://gdg.community.dev/gdg-baroda/",
-    "events": [
-      {
-        "title": "Agentic systems are distributed systems in disguise",
-        "start_date": "2026-11-29T04:30:00Z",
-        "end_date": "2026-11-29T07:00:00Z",
-        "url": "https://gdg.community.dev/e/m8bhgk/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "Tech Talk / Meetup"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",

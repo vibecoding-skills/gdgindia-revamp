@@ -250,7 +250,25 @@
     "city": "Visakhapatnam",
     "name": "GDG Vizag",
     "url": "https://gdg.community.dev/gdg-vizag/",
-    "events": []
+    "events": [
+      {
+        "title": "DevFest Vizag 2026",
+        "start_date": "2026-12-26T03:30:00Z",
+        "end_date": "2026-12-26T11:00:00Z",
+        "url": "https://gdg.community.dev/e/m4gqwe/",
+        "type": "In person",
+        "tags": [
+          "AI - AI Studio",
+          "AI - Gemma",
+          "Career Development",
+          "DevFest",
+          "Firebase",
+          "Networking",
+          "UX / UI Design",
+          "Web"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG Cloud",
@@ -920,7 +938,26 @@
     "city": "Prayagraj",
     "name": "GDG Prayagraj",
     "url": "https://gdg.community.dev/gdg-prayagraj/",
-    "events": []
+    "events": [
+      {
+        "title": "Devfest Prayagraj 2026",
+        "start_date": "2026-12-19T05:00:00Z",
+        "end_date": "2026-12-19T13:00:00Z",
+        "url": "https://gdg.community.dev/e/mbsctf/",
+        "type": "In person",
+        "tags": [
+          "AI - Gemini",
+          "AI - Gemma",
+          "Build with AI",
+          "Conference",
+          "DevFest",
+          "Hackathon",
+          "Networking",
+          "Tech Talk / Meetup",
+          "Web"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",

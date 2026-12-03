@@ -265,7 +265,8 @@
           "Firebase",
           "Networking",
           "UX / UI Design",
-          "Web"
+          "Web",
+          "Workshop / hands-on session"
         ]
       }
     ]
@@ -449,7 +450,6 @@
           "AI - Gemini Enterprise Agent Platform",
           "AI - Gemma",
           "Build with AI",
-          "DevFest",
           "Hackathon",
           "Workshop / hands-on session"
         ]
@@ -539,7 +539,30 @@
     "city": "Udaipur",
     "name": "GDG Udaipur",
     "url": "https://gdg.community.dev/gdg-udaipur/",
-    "events": []
+    "events": [
+      {
+        "title": "DevFest Udaipur 2026",
+        "start_date": "2026-12-26T03:00:00Z",
+        "end_date": "2026-12-26T14:30:00Z",
+        "url": "https://gdg.community.dev/e/mydqwx/",
+        "type": "In person",
+        "tags": [
+          "AI",
+          "AI - AI Studio",
+          "AI - Gemini",
+          "AI - Gemini Enterprise Agent Platform",
+          "AI - Gemma",
+          "Build with AI",
+          "Conference",
+          "DevFest",
+          "Google Cloud",
+          "Tech Talk / Meetup",
+          "UX / UI Design",
+          "Web",
+          "Workshop / hands-on session"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",

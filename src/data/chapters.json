@@ -723,7 +723,23 @@
     "city": "Jammu",
     "name": "GDG Jammu",
     "url": "https://gdg.community.dev/gdg-jammu/",
-    "events": []
+    "events": [
+      {
+        "title": "DevFest Jammu 2026: Build What Matters",
+        "start_date": "2026-12-27T04:30:00Z",
+        "end_date": "2026-12-27T10:30:00Z",
+        "url": "https://gdg.community.dev/e/mzhk68/",
+        "type": "In person",
+        "tags": [
+          "AI",
+          "Conference",
+          "DevFest",
+          "Hackathon",
+          "Tech Talk / Meetup",
+          "Workshop / hands-on session"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",

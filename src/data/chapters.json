@@ -174,20 +174,7 @@
     "city": "Mumbai",
     "name": "GDG MAD",
     "url": "https://gdg.community.dev/gdg-mad/",
-    "events": [
-      {
-        "title": "DevFest Mumbai 2026",
-        "start_date": "2026-12-05T02:30:00Z",
-        "end_date": "2026-12-05T12:30:00Z",
-        "url": "https://gdg.community.dev/e/mcykrh/",
-        "type": "In person",
-        "tags": [
-          "AI - Gemini",
-          "DevFest",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",
@@ -299,10 +286,10 @@
     "url": "https://gdg.community.dev/gdg-cloud-new-delhi/",
     "events": [
       {
-        "title": "MeghManthan",
-        "start_date": "2026-12-05T03:30:00Z",
-        "end_date": "2026-12-05T10:00:00Z",
-        "url": "https://gdg.community.dev/e/myburp/",
+        "title": "AIManthan 2.0",
+        "start_date": "2027-01-09T03:30:00Z",
+        "end_date": "2027-01-09T11:00:00Z",
+        "url": "https://gdg.community.dev/e/mrz982/",
         "type": "In person",
         "tags": []
       }
@@ -345,17 +332,6 @@
     "name": "GDG Madurai",
     "url": "https://gdg.community.dev/gdg-madurai/",
     "events": [
-      {
-        "title": "Road to Google GDE – Your Journey Starts Here!",
-        "start_date": "2026-12-05T04:30:00Z",
-        "end_date": "2026-12-05T07:00:00Z",
-        "url": "https://gdg.community.dev/e/mgyht2/",
-        "type": "In person",
-        "tags": [
-          "Conference",
-          "Tech Talk / Meetup"
-        ]
-      },
       {
         "title": "DEVFEST 2026",
         "start_date": "2026-12-18T04:30:00Z",
@@ -437,23 +413,6 @@
     "name": "GDG Pune",
     "url": "https://gdg.community.dev/gdg-pune/",
     "events": [
-      {
-        "title": "Build with Gemini: Pune Metro Edition - A sprint hackathon on a moving Pune Metro train!",
-        "start_date": "2026-12-05T03:30:00Z",
-        "end_date": "2026-12-05T11:30:00Z",
-        "url": "https://gdg.community.dev/e/m9kqva/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "AI - AI Studio",
-          "AI - Gemini",
-          "AI - Gemini Enterprise Agent Platform",
-          "AI - Gemma",
-          "Build with AI",
-          "Hackathon",
-          "Workshop / hands-on session"
-        ]
-      },
       {
         "title": "DevFest Pune 2026: Build, Secure, Scale — Agentic AI, Tokenization & Quantum",
         "start_date": "2026-12-13T03:30:00Z",
@@ -609,60 +568,14 @@
     "city": "Ahmedabad",
     "name": "GDG Ahmedabad",
     "url": "https://gdg.community.dev/gdg-ahmedabad/",
-    "events": [
-      {
-        "title": "GDG Ahmedabad DevFest 2026",
-        "start_date": "2026-12-05T02:30:00Z",
-        "end_date": "2026-12-05T13:30:00Z",
-        "url": "https://gdg.community.dev/e/mrt9sa/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "AI - Gemini",
-          "AI - Gemini Enterprise Agent Platform",
-          "AI - Gemma",
-          "Android",
-          "Angular",
-          "Conference",
-          "DevFest",
-          "Firebase",
-          "Flutter",
-          "Google Cloud",
-          "Google Play",
-          "Networking",
-          "Web",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",
     "city": "Bangalore",
     "name": "GDG Bangalore",
     "url": "https://gdg.community.dev/gdg-bangalore/",
-    "events": [
-      {
-        "title": "DevFest Bengaluru 2026",
-        "start_date": "2026-12-05T03:30:00Z",
-        "end_date": "2026-12-05T12:30:00Z",
-        "url": "https://gdg.community.dev/e/mm4cuk/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "AI - AI Studio",
-          "AI - Gemini",
-          "Android",
-          "Community Building",
-          "DevFest",
-          "Flutter",
-          "Google Cloud",
-          "Networking",
-          "Web",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",
@@ -874,14 +787,6 @@
     "name": "GDG Cloud Nagpur",
     "url": "https://gdg.community.dev/gdg-cloud-nagpur/",
     "events": [
-      {
-        "title": "Beyond the Demo: What It Takes to Build an AI Agent People Can Use",
-        "start_date": "2026-12-05T05:30:00Z",
-        "end_date": "2026-12-05T06:30:00Z",
-        "url": "https://gdg.community.dev/e/m47puk/",
-        "type": "In person",
-        "tags": []
-      },
       {
         "title": "DevFest Nagpur 2026",
         "start_date": "2026-12-19T04:30:00Z",

@@ -188,7 +188,21 @@
     "city": "Chandigarh",
     "name": "GDG Chandigarh",
     "url": "https://gdg.community.dev/gdg-chandigarh/",
-    "events": []
+    "events": [
+      {
+        "title": "GDG Chandigarh Devfest 2026",
+        "start_date": "2026-12-19T04:30:00Z",
+        "end_date": "2026-12-19T10:30:00Z",
+        "url": "https://gdg.community.dev/e/m9gdm8/",
+        "type": "In person",
+        "tags": [
+          "AI",
+          "Conference",
+          "DevFest",
+          "Tech Talk / Meetup"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",

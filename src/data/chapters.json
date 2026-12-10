@@ -199,7 +199,8 @@
           "AI",
           "Conference",
           "DevFest",
-          "Tech Talk / Meetup"
+          "Tech Talk / Meetup",
+          "Workshop / hands-on session"
         ]
       }
     ]
@@ -516,7 +517,6 @@
           "AI - Gemini",
           "AI - Gemini Enterprise Agent Platform",
           "AI - Gemma",
-          "Build with AI",
           "Conference",
           "DevFest",
           "Google Cloud",
@@ -612,20 +612,6 @@
     "name": "GDG Jammu",
     "url": "https://gdg.community.dev/gdg-jammu/",
     "events": [
-      {
-        "title": "DevFest Jammu 2026 | Know Before You Go !",
-        "start_date": "2026-12-09T15:30:00Z",
-        "end_date": "2026-12-09T16:30:00Z",
-        "url": "https://gdg.community.dev/e/m4t82g/",
-        "type": "Virtual",
-        "tags": [
-          "Community Building",
-          "DevFest",
-          "Hackathon",
-          "Networking",
-          "Workshop / hands-on session"
-        ]
-      },
       {
         "title": "DevFest Jammu 2026: Build What Matters",
         "start_date": "2026-12-27T04:30:00Z",
@@ -881,7 +867,6 @@
         "tags": [
           "AI - Gemini",
           "AI - Gemma",
-          "Build with AI",
           "Conference",
           "DevFest",
           "Hackathon",
@@ -927,7 +912,19 @@
     "city": "Gandhinagar",
     "name": "GDG Cloud Gandhinagar",
     "url": "https://gdg.community.dev/gdg-cloud-gandhinagar/",
-    "events": []
+    "events": [
+      {
+        "title": "Code, Collaborate, Automate: Open Source & AI Agents",
+        "start_date": "2026-12-12T04:30:00Z",
+        "end_date": "2026-12-12T07:30:00Z",
+        "url": "https://gdg.community.dev/e/mmk2uz/",
+        "type": "In person",
+        "tags": [
+          "AI",
+          "Google Cloud"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG Cloud",

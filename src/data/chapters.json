@@ -245,7 +245,25 @@
     "city": "Hyderabad",
     "name": "GDG Cloud Hyderabad",
     "url": "https://gdg.community.dev/gdg-cloud-hyderabad/",
-    "events": []
+    "events": [
+      {
+        "title": "Gemini 4 Sprints - Hyderabad Edition",
+        "start_date": "2026-12-27T03:30:00Z",
+        "end_date": "2026-12-27T12:30:00Z",
+        "url": "https://gdg.community.dev/e/mguasp/",
+        "type": "In person",
+        "tags": [
+          "AI",
+          "AI - AI Studio",
+          "AI - Gemini",
+          "Build with AI",
+          "Community Building",
+          "DevFest",
+          "Networking",
+          "Workshop / hands-on session"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",

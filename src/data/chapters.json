@@ -272,6 +272,24 @@
     "url": "https://gdg.community.dev/gdg-vizag/",
     "events": [
       {
+        "title": "AI Inside Out | A 5-Day Hands-on Pre-DevFest Workshop by GDG Vizag",
+        "start_date": "2026-12-14T00:30:00Z",
+        "end_date": "2026-12-18T16:30:00Z",
+        "url": "https://gdg.community.dev/e/mzzjxa/",
+        "type": "Virtual",
+        "tags": [
+          "AI - Gemini",
+          "AI - Gemma",
+          "Build with AI",
+          "Career Development",
+          "Community Building",
+          "Conference",
+          "DevFest",
+          "Tech Talk / Meetup",
+          "Workshop / hands-on session"
+        ]
+      },
+      {
         "title": "DevFest Vizag 2026",
         "start_date": "2026-12-26T03:30:00Z",
         "end_date": "2026-12-26T11:00:00Z",
@@ -609,22 +627,7 @@
     "city": "Coimbatore",
     "name": "GDG Coimbatore",
     "url": "https://gdg.community.dev/gdg-coimbatore/",
-    "events": [
-      {
-        "title": "DevFest Coimbatore 2026",
-        "start_date": "2026-12-12T03:00:00Z",
-        "end_date": "2026-12-12T11:30:00Z",
-        "url": "https://gdg.community.dev/e/mp95ms/",
-        "type": "In person",
-        "tags": [
-          "AI - Gemini",
-          "Conference",
-          "DevFest",
-          "Tech Talk / Meetup",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",
@@ -739,21 +742,7 @@
     "city": "Gurugram",
     "name": "GDG Gurugram",
     "url": "https://gdg.community.dev/gdg-gurugram/",
-    "events": [
-      {
-        "title": "Devfest Gurugram 2026",
-        "start_date": "2026-12-12T04:00:00Z",
-        "end_date": "2026-12-12T10:30:00Z",
-        "url": "https://gdg.community.dev/e/m54wph/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "AI - Gemini",
-          "Conference",
-          "DevFest"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG Cloud",
@@ -817,19 +806,7 @@
     "city": "Madurai",
     "name": "GDG Cloud Madurai",
     "url": "https://gdg.community.dev/gdg-cloud-madurai/",
-    "events": [
-      {
-        "title": "Google Cloud Community Day Madurai 2026",
-        "start_date": "2026-12-12T03:30:00Z",
-        "end_date": "2026-12-12T10:30:00Z",
-        "url": "https://gdg.community.dev/e/m27ty6/",
-        "type": "In person",
-        "tags": [
-          "Conference",
-          "Google Cloud"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG Cloud",
@@ -946,19 +923,7 @@
     "city": "Gandhinagar",
     "name": "GDG Cloud Gandhinagar",
     "url": "https://gdg.community.dev/gdg-cloud-gandhinagar/",
-    "events": [
-      {
-        "title": "Code, Collaborate, Automate: Open Source & AI Agents",
-        "start_date": "2026-12-12T04:30:00Z",
-        "end_date": "2026-12-12T07:30:00Z",
-        "url": "https://gdg.community.dev/e/mmk2uz/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "Google Cloud"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG Cloud",

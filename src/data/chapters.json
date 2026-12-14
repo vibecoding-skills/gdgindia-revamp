@@ -90,31 +90,7 @@
     "city": "Nagpur",
     "name": "GDG Nagpur",
     "url": "https://gdg.community.dev/gdg-nagpur/",
-    "events": [
-      {
-        "title": "DevFest Nagpur 2026 – Central India’s Largest Developer Conference : 7th Edition",
-        "start_date": "2026-12-13T05:00:00Z",
-        "end_date": "2026-12-13T14:30:00Z",
-        "url": "https://gdg.community.dev/e/mm64v2/",
-        "type": "In person",
-        "tags": [
-          "AI - Gemini",
-          "Accessibility",
-          "Career Development",
-          "Conference",
-          "DevFest",
-          "Earth Engine",
-          "Firebase",
-          "Get Certified",
-          "Google Cloud",
-          "Hackathon",
-          "Tech Talk / Meetup",
-          "UX / UI Design",
-          "Web",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",
@@ -470,38 +446,7 @@
     "city": "Pune",
     "name": "GDG Pune",
     "url": "https://gdg.community.dev/gdg-pune/",
-    "events": [
-      {
-        "title": "DevFest Pune 2026: Build, Secure, Scale — Agentic AI, Tokenization & Quantum",
-        "start_date": "2026-12-13T03:30:00Z",
-        "end_date": "2026-12-13T12:30:00Z",
-        "url": "https://gdg.community.dev/e/m72bzx/",
-        "type": "In person",
-        "tags": [
-          "AI",
-          "AI - AI Studio",
-          "AI - Gemini",
-          "AI - Gemini Enterprise Agent Platform",
-          "AR/VR",
-          "Accessibility",
-          "Android",
-          "Angular",
-          "Career Development",
-          "Community Building",
-          "Conference",
-          "DevFest",
-          "Firebase",
-          "Flutter",
-          "Google Cloud",
-          "Google Maps Platform",
-          "Google Play",
-          "Google Workspace",
-          "Networking",
-          "Web",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",
@@ -641,7 +586,20 @@
     "city": "Vadodara",
     "name": "GDG Baroda",
     "url": "https://gdg.community.dev/gdg-baroda/",
-    "events": []
+    "events": [
+      {
+        "title": "End of the Year 2026 Meet Up",
+        "start_date": "2026-12-20T04:30:00Z",
+        "end_date": "2026-12-20T06:30:00Z",
+        "url": "https://gdg.community.dev/e/mwax8t/",
+        "type": "In person",
+        "tags": [
+          "Community Building",
+          "Networking",
+          "Tech Talk / Meetup"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",
@@ -756,21 +714,7 @@
     "city": "Guwahati",
     "name": "GDG Guwahati",
     "url": "https://gdg.community.dev/gdg-guwahati/",
-    "events": [
-      {
-        "title": "Google Developers Group Guwahati 2026",
-        "start_date": "2026-12-13T05:30:00Z",
-        "end_date": "2026-12-13T11:30:00Z",
-        "url": "https://gdg.community.dev/e/mrgrc2/",
-        "type": "In person",
-        "tags": [
-          "AI - Gemini",
-          "DevFest",
-          "Hackathon",
-          "Workshop / hands-on session"
-        ]
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG",

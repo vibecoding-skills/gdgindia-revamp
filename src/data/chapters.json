@@ -234,7 +234,6 @@
           "AI - Gemini",
           "Build with AI",
           "Community Building",
-          "DevFest",
           "Networking",
           "Workshop / hands-on session"
         ]
@@ -272,15 +271,7 @@
         "url": "https://gdg.community.dev/e/m4gqwe/",
         "type": "In person",
         "tags": [
-          "AI - AI Studio",
-          "AI - Gemma",
-          "Career Development",
-          "DevFest",
-          "Firebase",
-          "Networking",
-          "UX / UI Design",
-          "Web",
-          "Workshop / hands-on session"
+          "DevFest"
         ]
       }
     ]
@@ -446,7 +437,21 @@
     "city": "Pune",
     "name": "GDG Pune",
     "url": "https://gdg.community.dev/gdg-pune/",
-    "events": []
+    "events": [
+      {
+        "title": "Gemini 4 — Idea Sprints: Road to MVP",
+        "start_date": "2026-12-19T03:30:00Z",
+        "end_date": "2026-12-19T11:30:00Z",
+        "url": "https://gdg.community.dev/e/mm3rf7/",
+        "type": "In person",
+        "tags": [
+          "AI - Gemini",
+          "AI - Gemini Enterprise Agent Platform",
+          "Build with AI",
+          "Hackathon"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",
@@ -544,7 +549,28 @@
     "city": "Jalandhar",
     "name": "GDG Jalandhar",
     "url": "https://gdg.community.dev/gdg-jalandhar/",
-    "events": []
+    "events": [
+      {
+        "title": "Bring Your Own Agent, Bring Your Own Problem | GDG Jalandhar",
+        "start_date": "2026-12-26T05:30:00Z",
+        "end_date": "2026-12-26T08:30:00Z",
+        "url": "https://gdg.community.dev/e/mp2njk/",
+        "type": "In person",
+        "tags": [
+          "AI",
+          "AI - AI Studio",
+          "AI - Gemini",
+          "Build with AI",
+          "Firebase",
+          "Flutter",
+          "Google Cloud",
+          "Networking",
+          "Tech Talk / Meetup",
+          "Web",
+          "Workshop / hands-on session"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",

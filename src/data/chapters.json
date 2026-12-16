@@ -605,7 +605,16 @@
     "city": "Delhi",
     "name": "GDG New Delhi",
     "url": "https://gdg.community.dev/gdg-new-delhi/",
-    "events": []
+    "events": [
+      {
+        "title": "Beyond the Model",
+        "start_date": "2026-12-20T04:30:00Z",
+        "end_date": "2026-12-20T09:30:00Z",
+        "url": "https://gdg.community.dev/e/mjbn7t/",
+        "type": "In person",
+        "tags": []
+      }
+    ]
   },
   {
     "type": "GDG",

@@ -685,7 +685,18 @@
     "city": "Noida",
     "name": "GDG Noida",
     "url": "https://gdg.community.dev/gdg-noida/",
-    "events": []
+    "events": [
+      {
+        "title": "Data & GenAI Nexus 8.0 🚀",
+        "start_date": "2026-12-19T04:30:00Z",
+        "end_date": "2026-12-19T12:00:00Z",
+        "url": "https://gdg.community.dev/e/mvpr9p/",
+        "type": "In person",
+        "tags": [
+          "Build with AI"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",

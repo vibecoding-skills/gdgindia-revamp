@@ -247,24 +247,6 @@
     "url": "https://gdg.community.dev/gdg-vizag/",
     "events": [
       {
-        "title": "AI Inside Out | A 5-Day Hands-on Pre-DevFest Workshop by GDG Vizag",
-        "start_date": "2026-12-14T00:30:00Z",
-        "end_date": "2026-12-18T16:30:00Z",
-        "url": "https://gdg.community.dev/e/mzzjxa/",
-        "type": "Virtual",
-        "tags": [
-          "AI - Gemini",
-          "AI - Gemma",
-          "Build with AI",
-          "Career Development",
-          "Community Building",
-          "Conference",
-          "DevFest",
-          "Tech Talk / Meetup",
-          "Workshop / hands-on session"
-        ]
-      },
-      {
         "title": "DevFest Vizag 2026",
         "start_date": "2026-12-26T03:30:00Z",
         "end_date": "2026-12-26T11:00:00Z",
@@ -303,14 +285,6 @@
     "name": "GDG Cloud New Delhi",
     "url": "https://gdg.community.dev/gdg-cloud-new-delhi/",
     "events": [
-      {
-        "title": "Gemini 4 Sprint: Idea Sprints – Road to MVP",
-        "start_date": "2026-12-18T03:30:00Z",
-        "end_date": "2026-12-18T11:00:00Z",
-        "url": "https://gdg.community.dev/e/mwswu7/",
-        "type": "In person",
-        "tags": []
-      },
       {
         "title": "AIManthan 2.0",
         "start_date": "2027-01-09T03:30:00Z",
@@ -739,7 +713,19 @@
     "city": "Bhopal",
     "name": "GDG Cloud Bhopal",
     "url": "https://gdg.community.dev/gdg-cloud-bhopal/",
-    "events": []
+    "events": [
+      {
+        "title": "GDG Cloud Bhopal: The Final Commit '26 🚀",
+        "start_date": "2026-12-27T10:30:00Z",
+        "end_date": "2026-12-27T14:30:00Z",
+        "url": "https://gdg.community.dev/e/mmukb8/",
+        "type": "In person",
+        "tags": [
+          "Tech Talk / Meetup",
+          "Workshop / hands-on session"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",
@@ -890,16 +876,7 @@
     "city": "Noida",
     "name": "GDG Cloud Noida",
     "url": "https://gdg.community.dev/gdg-cloud-noida/",
-    "events": [
-      {
-        "title": "Gemini 4 Sprints!",
-        "start_date": "2026-12-18T03:30:00Z",
-        "end_date": "2026-12-18T11:30:00Z",
-        "url": "https://gdg.community.dev/e/mnnj84/",
-        "type": "In person",
-        "tags": []
-      }
-    ]
+    "events": []
   },
   {
     "type": "GDG Cloud",

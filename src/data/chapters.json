@@ -66,8 +66,8 @@
     "events": [
       {
         "title": "DevFest Jodhpur 2026",
-        "start_date": "2026-12-27T05:30:00Z",
-        "end_date": "2026-12-27T13:30:00Z",
+        "start_date": "2026-12-27T05:00:00Z",
+        "end_date": "2026-12-27T13:00:00Z",
         "url": "https://gdg.community.dev/e/mjeyn8/",
         "type": "In person",
         "tags": [
@@ -456,7 +456,18 @@
     "city": "Vadodara",
     "name": "GDG Baroda",
     "url": "https://gdg.community.dev/gdg-baroda/",
-    "events": []
+    "events": [
+      {
+        "title": "Build and Run Your First Local Model with Gemma and Colab TPU",
+        "start_date": "2026-12-24T04:00:00Z",
+        "end_date": "2026-12-24T06:30:00Z",
+        "url": "https://gdg.community.dev/e/mpuus8/",
+        "type": "In person",
+        "tags": [
+          "Workshop / hands-on session"
+        ]
+      }
+    ]
   },
   {
     "type": "GDG",
